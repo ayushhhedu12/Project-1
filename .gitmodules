@@ -1,0 +1,3 @@
+[submodule "novo-project"]
+	path = novo-project
+	url = https://github.com/novonitxxh/colorum.git
